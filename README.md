@@ -105,107 +105,107 @@ The screenshots below are numbered in the same order as my evidence set. All ima
 
 ### Lab setup and system information
 
-**1. UFW firewall configuration**
+**UFW firewall configuration**
 
 ![Screenshot 1 – UFW firewall configuration](screenshots/1.png)
 
-**6. VirtualBox VM configuration**
+**VirtualBox VM configuration**
 
 ![Screenshot 6 – VirtualBox VM configuration](screenshots/6.png)
 
-**8. Kali system information**
+**Kali system information**
 
 ![Screenshot 8 – Kali system information](screenshots/8.png)
 
-**14. CPU information**
+**CPU information**
 
 ![Screenshot 14 – CPU information](screenshots/14.png)
 
-**18. Additional CPU information**
+**Additional CPU information**
 
 ![Screenshot 18 – Additional CPU information](screenshots/18.png)
 
 ### Security checks and package maintenance
 
-**7. Initial UFW and SSH status**
+**Initial UFW and SSH status**
 
 ![Screenshot 7 – Initial firewall and SSH status](screenshots/7.png)
 
-**9. Installed security tools check**
+**Installed security tools check**
 
 ![Screenshot 9 – Installed security tools](screenshots/9.png)
 
-**11. Package upgrade activity**
+**Package upgrade activity**
 
 ![Screenshot 11 – Package upgrade activity](screenshots/11.png)
 
-**13. User groups and sudo permissions**
+**User groups and sudo permissions**
 
 ![Screenshot 13 – User groups and sudo permissions](screenshots/13.png)
 
-**20. APT package-list update**
+**APT package-list update**
 
 ![Screenshot 20 – APT update](screenshots/20.png)
 
-**21. Package configuration activity**
+**Package configuration activity**
 
 ![Screenshot 21 – Package configuration activity](screenshots/21.png)
 
-**23. Listening sockets, firewall and user information**
+**Listening sockets, firewall and user information**
 
 ![Screenshot 23 – Listening sockets, firewall and user information](screenshots/23.png)
 
 ### Network validation
 
-**16. Network interfaces and routes**
+**Network interfaces and routes**
 
 ![Screenshot 16 – Network interfaces and routes](screenshots/16.png)
 
-**19. Internal network host discovery**
+**Internal network host discovery**
 
 ![Screenshot 19 – Internal network host discovery](screenshots/19.png)
 
-**22. Ping connectivity test**
+**Ping connectivity test**
 
 ![Screenshot 22 – Ping connectivity test](screenshots/22.png)
 
 ### Nmap reconnaissance
 
-**2. Nmap default-script scan output**
+**Nmap default-script scan output**
 
 ![Screenshot 2 – Nmap script scan output](screenshots/2.png)
 
-**3. Additional Nmap script scan output**
+**Additional Nmap script scan output**
 
 ![Screenshot 3 – Additional Nmap script scan output](screenshots/3.png)
 
-**4. Nmap default-script scan output**
+**Nmap default-script scan output**
 
 ![Screenshot 4 – Nmap script scan output](screenshots/4.png)
 
-**5. Further Nmap script scan output**
+**Further Nmap script scan output**
 
 ![Screenshot 5 – Further Nmap script scan output](screenshots/5.png)
 
-**12. Nmap OS detection**
+**Nmap OS detection**
 
 ![Screenshot 12 – Nmap OS detection](screenshots/12.png)
 
-**15. Additional OS detection output**
+**Additional OS detection output**
 
 ![Screenshot 15 – Additional OS detection output](screenshots/15.png)
 
-**17. Nmap service and version detection**
+**Nmap service and version detection**
 
 ![Screenshot 17 – Nmap service and version detection](screenshots/17.png)
 
 ### Recovery evidence
 
-**10. VirtualBox snapshot**
+**VirtualBox snapshot**
 
 ![Screenshot 10 – VirtualBox snapshot](screenshots/10.png)
 
-**24. Saved Kali VM state**
+**Saved Kali VM state**
 
 ![Screenshot 24 – Saved Kali VM state](screenshots/24.png)
 
